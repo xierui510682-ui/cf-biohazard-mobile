@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.wrangler/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+.DS_Store

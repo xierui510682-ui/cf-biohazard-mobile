@@ -1,0 +1,18 @@
+{
+  "name": "火线突击 · CROSSFIRE WEB 3D",
+  "short_name": "火线突击3D",
+  "description": "跨端高画质 3D FPS 单机射击游戏（5v5 团队竞技 & 16人生化金字塔）",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070c15",
+  "theme_color": "#070c15",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "cf-web-fps",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cross-platform 3D FPS web game (Team Deathmatch & Biohazard) built with Three.js, Vite, and TypeScript",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:open": "npx cap open android",
+    "android:apk:debug": "npm run build && npx cap sync android && cd android && gradlew.bat assembleDebug",
+    "android:apk:release": "npm run build && npx cap sync android && cd android && gradlew.bat assembleRelease",
+    "deploy:vercel": "npx vercel --prod",
+    "deploy:cf": "npm run build && npx wrangler pages deploy dist --project-name cf-web-fps"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/status-bar": "^9.0.3",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@types/three": "^0.174.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}

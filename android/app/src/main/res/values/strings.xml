@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">火线突击 3D</string>
+    <string name="title_activity_main">火线突击 3D</string>
+    <string name="package_name">com.cfwebfps.game</string>
+    <string name="custom_url_scheme">com.cfwebfps.game</string>
+</resources>
